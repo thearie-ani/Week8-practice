@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <title>Responsive</title>
+    </head>
+    <body>
+        <div class="flex flex-col bg-white">
+            <h1 class="text-black text-center font-mono font-bold text-2xl m-3 ">Our Menu </h1>
+            <div class="flex flex-col">
+                <div class="flex justify-center gap-5">
+                    <button class="bg-white pl-2 pr-2 rounded-lg border-2 border-yellow-400">All</button>
+                    <button class="bg-white pl-2 pr-2 rounded-lg border-2 border-yellow-400">Breakfast</button>
+                    <button class="bg-white pl-2 pr-2 rounded-lg border-2 border-yellow-400">Lunch</button>
+                    <button class="bg-white pl-2 pr-2 rounded-lg border-2 border-yellow-400">Shakes</button>
+                    <button class="bg-white pl-2 pr-2 rounded-lg border-2 border-yellow-400">Dinner</button>
+                </div>
+                <div class="flex flex-col max-[500px]:p-15 p-3 gap-7">
+                    <div class="max-[500px]:grid-cols-1 grid grid-cols-[200px_1fr] ">
+                        <img class="max-[500px]:w-90 max-[500px]:h-65 w-40 h-35 border-3 border-yellow-500 rounded-xl" src="https://www.spoonforkbacon.com/wp-content/uploads/2023/04/milshake-recipe-card.jpg">
+                        <div class="flex flex-col p-3">
+                            <div class="flex p-2 w-auto justify-between">
+                                <div class="font-serif font-bold">MilkShake</div>
+                                <div class="text-yellow-500">$5.99</div>
+                            </div>
+                            <hr>
+                            <div>description</div>
+                        </div>
+                    </div>
+                    <div class="max-[500px]:grid-cols-1 grid grid-cols-[200px_1fr] ">
+                        <img class="max-[500px]:w-90 max-[500px]:h-65 w-40 h-35 border-3 border-yellow-500 rounded-xl" src="https://simplyhomecooked.com/wp-content/uploads/2022/08/buttermilk-pancakes.jpg">
+                        <div class="">
+                            <div class="flex p-2 w-auto justify-between">
+                                <div class="font-serif font-bold">Buttermilk Pancakes</div>
+                                <div class="text-yellow-500">$8.99</div>
+                            </div>
+                            <hr>
+                            <div>description</div>
+                        </div>
+                    </div>
+                    <div class="max-[500px]:grid-cols-1 grid grid-cols-[200px_1fr] ">
+                        <img class="max-[500px]:w-90 max-[500px]:h-65 w-40 h-35 border-3 border-yellow-500 rounded-xl" src="https://tse2.mm.bing.net/th/id/OIP.-74oOOBTp2YSzPUdlP6ovQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+                        <div class="flex flex-col">
+                            <div class="flex p-2 w-auto justify-between">
+                                <div class="font-serif font-bold">Chicken</div>
+                                <div class="text-yellow-500">$19.99</div>
+                            </div>
+                            <hr>
+                            <div>description</div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

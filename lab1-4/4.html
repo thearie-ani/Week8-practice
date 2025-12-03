@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Nav</title>
+  <style>
+    body{
+      background-color: skyblue;
+    }
+    .navbar{
+      display: flex;
+      background-color: white;
+      padding: 10px;
+      box-shadow: 1px;
+    }
+    .logo{
+      font-family: sans-serif;
+      flex-grow: 1;
+    }
+    .nav-links{
+      display: flex;
+      align-self: flex-end;
+
+      gap: 20px
+    }
+    .hamburger{
+      display: none;
+    }
+    .hamburger:active{
+      color: blue;
+    }
+    @media (max-width: 600px) {
+      .hamburger{
+        display: block;
+      }
+      .navbar{
+        position: relative;
+      }
+      .nav-links{
+        padding:10px;
+        display: none;
+        position: absolute;
+        background-color: white;
+        top:100%;
+        left: 0;
+        width:100%
+      }
+      .show{
+        display: flex;
+        flex-direction: column;
+
+      }
+    }
+
+  </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">NAV-BAR</div>
+
+      <div class="nav-links">
+        <div>Home</div>
+        <div>About</div>
+        <div>Projects</div>
+        <div>Contact</div>
+      </div>
+
+      <div class="hamburger" id="mobileMenu">
+        ☰
+      </div>
+    </div>
+      <script>
+        const hamburger = document.getElementById("mobileMenu");
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+          navLinks.classList.toggle("show");
+        });
+      </script>
+  </body>
+</html>
